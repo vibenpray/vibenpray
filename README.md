@@ -9,7 +9,7 @@
   🔭 I’m currently working on <a href="https://github.com/cereal-with-water/Face-Detection">Face Detection</a><br/>
   🌱 I’m currently learning <b>Zig, Rust</b><br/>
   🤝 I’m looking for help with <b>ML integration</b><br/>
-  👨‍💻 All of my projects are available at <a href="https://github.com/cereal-with-water">cereal-with-water</a><br/>
+  👨‍💻 All of my projects are available at <a href="https://github.com/cereal-with-water">vibenpray</a><br/>
   💬 Ask me about <b>OpenCV, dlib, Haar cascade, database transactions, Python face detection</b><br/>
   📫 How to reach me <b>kimbeom0713@gmail.com</b>
 </p>
