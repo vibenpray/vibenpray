@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ccffcc&height=300&section=header&text=Welcome&fontSize=90&animation=fadeIn&fontAlignY=38&desc=cereal-with-water's%20GitHub%20Profile&descAlignY=51&descAlign=62&fontColor=ffffff" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ccffcc&height=300&section=header&text=Welcome&fontSize=90&animation=fadeIn&fontAlignY=38&desc=vibenpray's%20GitHub%20Profile&descAlignY=51&descAlign=62&fontColor=ffffff" alt="header"/>
 </p>
 
 <h1 align="left">Hi 👋, I'm Aiden</h1>
@@ -9,7 +9,7 @@
   🔭 I’m currently working on <a href="https://github.com/vibenpray/Face-Detection">Face Detection</a><br/>
   🌱 I’m currently learning <b>Zig, Rust</b><br/>
   🤝 I’m looking for help with <b>ML integration</b><br/>
-  👨‍💻 All of my projects are available at <a href="https://github.com/cereal-with-water">vibenpray</a><br/>
+  👨‍💻 All of my projects are available at <a href="https://github.com/vibenpray">vibenpray</a><br/>
   💬 Ask me about <b>OpenCV, dlib, Haar cascade, database transactions, Python face detection</b><br/>
   📫 How to reach me <b>kimbeom0713@gmail.com</b>
 </p>
@@ -24,7 +24,7 @@
   <a href="https://www.linkedin.com/in/aiden-kim-531107249/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://hashnode.com/@cerealwithwater" target="_blank">
+  <a href="https://hashnode.com/@vibenpray" target="_blank">
   <img src="https://img.shields.io/badge/hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white"/>
   </a>
   
@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dev.to/cerealwithwater" target="_blank">
+  <a href="https://dev.to/vibenpray" target="_blank">
     <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=dev.to&logoColor=white"/>
   </a>
   <a href="https://kaggle.com/f1d89a" target="_blank">
@@ -51,7 +51,7 @@
 
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=cereal-with-water.cereal-with-water" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=vibenpray.vibenpray" />
 </p>
 <br><br>
 
@@ -71,20 +71,20 @@
 <p align="left">
   <b>Brain Tumor Detection (CNN using TensorFlow/Keras)</b><br/>
   Achieved 88.7% accuracy in tumor classification with custom-built CNN<br>
-  📁<a href="https://github.com/cereal-with-water/Brain-tumor-Detection" target="_blank">Brain-tumor-detection</a>
+  📁<a href="https://github.com/vibenpray/Brain-tumor-Detection" target="_blank">Brain-tumor-detection</a>
 </p>
 
 <p align="left">
   <b>Apple Vision Pro Interactive Heart Model</b><br/>
   Built an anatomy learning tool using Unity + Vision Pro SDK + C#<br>
-  📁<a href="https://github.com/cereal-with-water/Human-Anatomy-Public" target="_blank">Human-anatomy-lab</a>
+  📁<a href="https://github.com/vibenpray/Human-Anatomy-Public" target="_blank">Human-anatomy-lab</a>
 
 </p>
 
 <p align="left">
   <b>Air Quality & Hospital Admissions Analysis</b><br/>
   Explored impact of air pollution using Random Forest and regression models<br>
-  📁<a href="https://github.com/cereal-with-water/Hospitality-in-India" target="_blank">Air-quality-analysis</a>
+  📁<a href="https://github.com/vibenpray/Hospitality-in-India" target="_blank">Air-quality-analysis</a>
 </p>
 
 <p align="left">
@@ -92,7 +92,7 @@
   Developed a sleek Instagram-like photo-sharing app using <code>Flutter</code> and <code>Firebase</code><br/>
   Features include Firebase Auth, profile pages, personalized welcome, dynamic feed, and logout flow<br/>
   Ideal base for scalable social apps with authentication and feed logic<br/>
-  📁 <a href="https://github.com/cereal-with-water/Bright-app-Android" target="_blank">brightapp</a>
+  📁 <a href="https://github.com/vibenpray/Bright-app-Android" target="_blank">brightapp</a>
 </p>
 
 <br><br>
@@ -103,13 +103,13 @@
   <b>🔬 Research Assistant</b> @ <i>Western Michigan University</i><br/>
   Face detection & verification using <code>OpenCV</code>, <code>dlib</code>, <code>Haar Cascade</code><br/>
   Deepfake classification and face region comparison project<br/>
-  <!--📁 <a href="https://github.com/cereal-with-water/FaceDetection-DeepfakeVerification" target="_blank">FaceDetection-DeepfakeVerification</a>-->
+  <!--📁 <a href="https://github.com/vibenpray/FaceDetection-DeepfakeVerification" target="_blank">FaceDetection-DeepfakeVerification</a>-->
 </p>
 
 <p align="left">
   <b>🧑‍🏫 Teaching Assistant</b> – CS/DB Course<br/>
   Guided students in <code>SQL</code> queries, <code>MySQL</code> schema design, and transaction labs<br/>
-  <!--📁 <a href="https://github.com/cereal-with-water/DB-Order-Fulfillment" target="_blank">DB-Order-Fulfillment</a>-->
+  <!--📁 <a href="https://github.com/vibenpray/DB-Order-Fulfillment" target="_blank">DB-Order-Fulfillment</a>-->
 </p>
 
 
@@ -117,9 +117,9 @@
 
 <h2 align="left">📊 GitHub Stats</h2>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cereal-with-water&show_icons=true&theme=tokyonight" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cereal-with-water&theme=tokyonight" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=cereal-with-water&layout=compact&theme=tokyonight&card_width=350" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=vibenpray&show_icons=true&theme=tokyonight" height="180"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vibenpray&theme=tokyonight" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vibenpray&layout=compact&theme=tokyonight&card_width=350" height="160"/>
 </p>
 
 
