@@ -6,7 +6,7 @@
 <h3 align="left">Computer Vision · Machine Learning · Interactive Tech</h3>
 
 <p align="left">
-  🔭 I’m currently working on <a href="https://github.com/cereal-with-water/Face-Detection">Face Detection</a><br/>
+  🔭 I’m currently working on <a href="https://github.com/vibenpray/Face-Detection">Face Detection</a><br/>
   🌱 I’m currently learning <b>Zig, Rust</b><br/>
   🤝 I’m looking for help with <b>ML integration</b><br/>
   👨‍💻 All of my projects are available at <a href="https://github.com/cereal-with-water">vibenpray</a><br/>
