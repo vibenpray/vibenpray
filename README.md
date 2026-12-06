@@ -67,11 +67,6 @@ I enjoy working with computer vision and building interactive applications.
   Face detection & verification using <code>OpenCV</code>, <code>dlib</code>, <code>Haar Cascade</code><br/>
   Deepfake classification and face region comparison project<br/></p></td>
 </tr>
-<tr>
-<td width="110" valign="middle"><img src="assets/ui/teaching.svg" alt="Teaching" width="90" height="28"/></td>
-<td><p><b>Teaching Assistant</b> – CS/DB Course<br/>
-  Guided students in <code>SQL</code> queries, <code>MySQL</code> schema design, and transaction labs<br/></p></td>
-</tr>
 </table>
 
 <br/>
