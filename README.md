@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/header-mobile.svg"/>
-    <img src="assets/header.svg" alt="Hi, I’m Aiden — Computer Vision · Machine Learning · Interactive Tech" width="960"/>
+    <source media="(max-width: 600px)" srcset="assets/header-mobile.png"/>
+    <img src="assets/header.png" alt="Hi, I’m Aiden — a cozy pixel-art night workspace for Computer Vision, Machine Learning, and Interactive Tech" width="960"/>
   </picture>
 </p>
 
