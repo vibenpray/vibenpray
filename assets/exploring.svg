@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="92" viewBox="0 0 440 92" role="img" aria-labelledby="title desc">
+<title id="title">Currently exploring</title><desc id="desc">Rust · Zig · ML integration</desc>
+<style>.bg{fill:#f3edfc}.heading{fill:#7446a1}.body{fill:#57606a}@media(prefers-color-scheme:dark){.bg{fill:#231e30}.heading{fill:#c7a7ef}.body{fill:#c4bed1}}</style>
+<rect class="bg" width="440" height="92" rx="12"/>
+<text class="heading" x="24" y="34" font-family="Arial,sans-serif" font-size="17" font-weight="600">Currently exploring</text>
+<text class="body" x="24" y="64" font-family="Arial,sans-serif" font-size="15">Rust · Zig · ML integration</text>
+</svg>
