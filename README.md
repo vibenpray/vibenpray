@@ -19,88 +19,74 @@ I enjoy working with computer vision and building interactive applications.
   <a href="https://kaggle.com/f1d89a"><img src="assets/kaggle.svg" alt="Kaggle" height="34"/></a>
 </p>
 
-## ⚒ Tech Stack
+<h2><img src="assets/ui/wrench.svg" alt="" width="24" height="24"/> Tech Stack</h2>
 
-<p>
-  <b>Vision &amp; Data</b><br/>
-  <a href="https://www.python.org/"><img src="assets/icons/python.svg" alt="Python" title="Python" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://pytorch.org/"><img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://www.tensorflow.org/"><img src="assets/icons/tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://opencv.org/"><img src="assets/icons/opencv.svg" alt="OpenCV" title="OpenCV" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://pandas.pydata.org/"><img src="assets/icons/pandas.svg" alt="pandas" title="pandas" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://www.mysql.com/"><img src="assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="32" height="32"/></a>
-</p>
-<p>
-  <b>Apps &amp; Tools</b><br/>
-  <a href="https://unity.com/"><img src="assets/icons/unity.svg" alt="Unity" title="Unity" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="assets/icons/csharp.svg" alt="C#" title="C#" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://flutter.dev/"><img src="assets/icons/flutter.svg" alt="Flutter" title="Flutter" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://firebase.google.com/"><img src="assets/icons/firebase.svg" alt="Firebase" title="Firebase" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://git-scm.com/"><img src="assets/icons/git.svg" alt="Git" title="Git" width="32" height="32"/></a>
-  &nbsp;&nbsp;
-  <a href="https://www.kernel.org/"><img src="assets/icons/linux.svg" alt="Linux" title="Linux" width="32" height="32"/></a>
+<p align="center">
+  <img src="assets/ui/stack-vision.svg" alt="Vision &amp; Data: Python, PyTorch, TensorFlow, OpenCV, pandas, MySQL" width="380"/>
+  &nbsp;
+  <img src="assets/ui/stack-apps.svg" alt="Apps &amp; Tools: Unity, C#, Flutter, Firebase, Git, Linux" width="380"/>
 </p>
 
-<h2 align="left">🚀 Projects</h2>
+<h2><img src="assets/ui/rocket.svg" alt="" width="24" height="24"/> Projects</h2>
 
-<p align="left">
-  <b>Brain Tumor Detection (CNN using TensorFlow/Keras)</b><br/>
-  Achieved 88.7% accuracy in tumor classification with custom-built CNN<br>
-  📁<a href="https://github.com/vibenpray/Brain-tumor-Detection" target="_blank">Brain-tumor-detection</a>
-</p>
-
-<p align="left">
-  <b>Apple Vision Pro Interactive Heart Model</b><br/>
-  Built an anatomy learning tool using Unity + Vision Pro SDK + C#<br>
-  📁<a href="https://github.com/vibenpray/Human-Anatomy-Public" target="_blank">Human-anatomy-lab</a>
-
-</p>
-
-<p align="left">
-  <b>Air Quality & Hospital Admissions Analysis</b><br/>
-  Explored impact of air pollution using Random Forest and regression models<br>
-  📁<a href="https://github.com/vibenpray/Hospitality-in-India" target="_blank">Air-quality-analysis</a>
-</p>
-
-<p align="left">
-  <b>BrightApp – Flutter + Firebase SNS App</b><br/>
-  Developed a sleek Instagram-like photo-sharing app using <code>Flutter</code> and <code>Firebase</code><br/>
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><img src="assets/ui/index-01.svg" alt="" width="32" height="24"/> <b>Brain Tumor Detection (CNN using TensorFlow/<wbr>Keras)</b></p>
+<p>Achieved 88.7% accuracy in tumor classification with custom-built CNN<br>
+  <a href="https://github.com/vibenpray/Brain-tumor-Detection" target="_blank"><img src="assets/ui/arrow.svg" alt="" width="18" height="18"/> Brain-<wbr>tumor-<wbr>detection</a></p>
+</td>
+<td width="50%" valign="top">
+<p><img src="assets/ui/index-02.svg" alt="" width="32" height="24"/> <b>Apple Vision Pro Interactive Heart Model</b></p>
+<p>Built an anatomy learning tool using Unity + Vision Pro SDK + C#<br>
+  <a href="https://github.com/vibenpray/Human-Anatomy-Public" target="_blank"><img src="assets/ui/arrow.svg" alt="" width="18" height="18"/> Human-<wbr>anatomy-<wbr>lab</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><img src="assets/ui/index-03.svg" alt="" width="32" height="24"/> <b>Air Quality & Hospital Admissions Analysis</b></p>
+<p>Explored impact of air pollution using Random Forest and regression models<br>
+  <a href="https://github.com/vibenpray/Hospitality-in-India" target="_blank"><img src="assets/ui/arrow.svg" alt="" width="18" height="18"/> Air-<wbr>quality-<wbr>analysis</a></p>
+</td>
+<td width="50%" valign="top">
+<p><img src="assets/ui/index-04.svg" alt="" width="32" height="24"/> <b>BrightApp – Flutter + Firebase SNS App</b></p>
+<p>Developed a sleek Instagram-like photo-sharing app using <code>Flutter</code> and <code>Firebase</code><br/>
   Features include Firebase Auth, profile pages, personalized welcome, dynamic feed, and logout flow<br/>
   Ideal base for scalable social apps with authentication and feed logic<br/>
-  📁 <a href="https://github.com/vibenpray/Bright-app-Android" target="_blank">brightapp</a>
-</p>
+  <a href="https://github.com/vibenpray/Bright-app-Android" target="_blank"><img src="assets/ui/arrow.svg" alt="" width="18" height="18"/> brightapp</a></p>
+</td>
+</tr>
+</table>
 
-<h2 align="left">💼 Experience</h2>
+<h2><img src="assets/ui/briefcase.svg" alt="" width="24" height="24"/> Experience</h2>
 
-<p align="left">
-  <b>🔬 Research Assistant</b> @ <i>Western Michigan University</i><br/>
+<table>
+<tr>
+<td width="110" valign="middle"><img src="assets/ui/research.svg" alt="Research" width="90" height="28"/></td>
+<td><p><b>Research Assistant</b> @ <i>Western Michigan University</i><br/>
   Face detection & verification using <code>OpenCV</code>, <code>dlib</code>, <code>Haar Cascade</code><br/>
-  Deepfake classification and face region comparison project<br/>
-</p>
-
-<p align="left">
-  <b>🧑‍🏫 Teaching Assistant</b> – CS/DB Course<br/>
-  Guided students in <code>SQL</code> queries, <code>MySQL</code> schema design, and transaction labs<br/>
-</p>
+  Deepfake classification and face region comparison project<br/></p></td>
+</tr>
+<tr>
+<td width="110" valign="middle"><img src="assets/ui/teaching.svg" alt="Teaching" width="90" height="28"/></td>
+<td><p><b>Teaching Assistant</b> – CS/DB Course<br/>
+  Guided students in <code>SQL</code> queries, <code>MySQL</code> schema design, and transaction labs<br/></p></td>
+</tr>
+</table>
 
 <br/>
 
 <p align="center">
-  <img src="assets/exploring.svg" alt="Currently exploring Rust, Zig, and ML integration" width="440"/>
-  &nbsp;
-  <a href="https://hashnode.com/@vibenpray"><img src="assets/around-the-web.svg" alt="Around the web: LinkedIn, Blog, and Kaggle. Visit my blog." width="440"/></a>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/ui/exploring-mobile.svg"/>
+    <img src="assets/ui/exploring.svg" alt="Currently exploring: Rust, Zig, and ML integration" width="960"/>
+  </picture>
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/aiden-kim-531107249/">LinkedIn</a> ·
+  <a href="https://hashnode.com/@vibenpray">Blog</a> ·
+  <a href="https://kaggle.com/f1d89a">Kaggle</a> ·
   <a href="https://nedia-2c9.tistory.com/">Tistory</a> ·
   <a href="https://dev.to/vibenpray">Dev.to</a> ·
   <a href="https://www.instagram.com/aidenkm_/">Instagram</a> ·

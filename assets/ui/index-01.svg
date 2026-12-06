@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="24" viewBox="0 0 32 24" role="img" aria-label="01"><title>01</title><style>
+.panel{fill:#faf9fc;stroke:#d8d1e1}.tile{fill:#fff;stroke:#d8d1e1}
+.label{fill:#eee6f7}.labelText{fill:#694990}.text{fill:#24292f}.muted{fill:#57606a}
+.accent{fill:#b45b67}.tag{fill:#f6e8ec}.line{stroke:#d8d1e1}
+@media(prefers-color-scheme:dark){
+.panel{fill:#13151f;stroke:#484454}.tile{fill:#161824;stroke:#484454}
+.label{fill:#352a44}.labelText{fill:#d4bcec}.text{fill:#e6edf3}.muted{fill:#b4afc1}
+.accent{fill:#E6A0A5}.tag{fill:#35262e}.line{stroke:#484454}}
+</style><rect class="tag" width="32" height="24" rx="5"/><text x="7" y="17" class="accent" font-family="Arial,sans-serif" font-size="13" font-weight="700">01</text></svg>
